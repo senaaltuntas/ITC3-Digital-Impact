@@ -42,10 +42,11 @@ Voor elke fase:
 1. Controleer dat de vorige feature werkt en dat de relevante roadmap-taken zijn afgevinkt.
 2. Maak een branch vanaf `main`, bijvoorbeeld `feature/mindbloom-branding`.
 3. Implementeer alleen de taken van die feature.
-4. Controleer lokaal met build, lint en de relevante Playwright- of toegankelijkheidstest.
-5. Werk de checkboxen bij en beschrijf eventuele keuzes of beperkingen.
-6. Open een Pull Request en vraag minstens één medestudent om peer review.
-7. Merge pas na een goedgekeurde review en geslaagde checks.
+4. Gebruik duidelijke commits die de wijzigingen logisch beschrijven.
+5. Controleer lokaal met build, lint en de relevante Playwright- of toegankelijkheidstest.
+6. Werk de checkboxen bij en beschrijf eventuele keuzes of beperkingen.
+7. Open een Pull Request en vraag indien gewenst een medestudent om peer review.
+8. Merge na geslaagde checks en verwerk eventuele reviewfeedback.
 
 ## Fase 1 - Fundament, informatiearchitectuur en branding
 
@@ -223,7 +224,7 @@ Voor elke fase:
 - [ ] Configureer Netlify met `project` als base directory, de juiste buildopdracht en `project/dist` als publish directory.
 - [ ] Controleer de Netlify-deployment op routes, refresh van deep links, assets, formuliergedrag en mobiele weergave.
 - [ ] Voeg de live URL pas toe aan [`README.md`](./README.md) nadat de deployment is gecontroleerd.
-- [ ] Stel branch protection voor `main` in met verplichte Pull Request-review, minimaal één goedkeuring en geslaagde CI-checks.
+- [ ] Stel branch protection voor `main` in met verplichte Pull Requests en geslaagde CI-checks; een goedkeuring door een medestudent is niet verplicht.
 - [ ] Controleer dat geen secrets, persoonlijke gegevens of niet-gelicentieerde assets in de repository terechtkomen.
 
 **Controle vóór de PR:** geslaagde GitHub Actions-run, werkende Netlify-preview en gecontroleerde productie-URL.
@@ -245,7 +246,7 @@ Voor elke fase:
   - [ ] Beschrijf wat met meer tijd nog verbeterd zou worden.
 - [ ] Documenteer de gekozen stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, React Router, Oxlint en Playwright.
 - [ ] Voeg bronvermelding, licenties, privacykeuzes, onderwijsproject-disclaimer en beperkingen van de fictieve/educatieve organisatie toe.
-- [ ] Beschrijf de GitHub feature branches, Pull Requests, peer reviews en belangrijkste AI-ondersteunde keuzes.
+- [ ] Beschrijf de GitHub feature branches, Pull Requests, eventuele peer reviews en belangrijkste AI-ondersteunde keuzes.
 - [ ] Voeg de Netlify-live URL, CI-status en testcommando's toe wanneer deze beschikbaar zijn.
 - [ ] Loop de volledige functionele checklist door:
   - [ ] Zeven pagina's werken en zijn onderling bereikbaar.
@@ -261,7 +262,7 @@ Voor elke fase:
   - [ ] Er is een handmatige toegankelijkheidscontrole uitgevoerd naast automatische Playwright- en axe-tests.
   - [ ] Playwright-tests en CI zijn geslaagd.
 - [ ] Controleer de publicatievoorwaarden uit [`opgave/next-steps.md`](./opgave/next-steps.md), inclusief auteursrecht, bronbetrouwbaarheid, toestemming, privacy, disclaimer en onderhoud.
-- [ ] Laat de eindversie door een medestudent beoordelen en verwerk alleen goedgekeurde verbeteringen via een Pull Request.
+- [ ] Laat de eindversie desgewenst door een medestudent beoordelen en verwerk eventuele verbeteringen via een Pull Request.
 
 ## Definition of Done
 
@@ -273,5 +274,5 @@ Een feature is pas klaar wanneer:
 - alle interactieve onderdelen zonder muis werken en de focusvolgorde, focusindicatoren, toetsenbordacties en screenreader-statussen handmatig zijn gecontroleerd;
 - bronvermelding, privacy en rechten passend zijn geregeld;
 - lint en build slagen en relevante Playwright-tests slagen;
-- een Pull Request is beoordeeld en goedgekeurd;
+- een Pull Request is aangemaakt en de vereiste checks zijn geslaagd;
 - de roadmap en README de werkelijke status weergeven.
