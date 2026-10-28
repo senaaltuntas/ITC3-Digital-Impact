@@ -80,13 +80,13 @@ Voor elke fase:
 
 **Branch:** `feature/homepage`
 
-- [ ] Bouw de homepage met een rustige hero-sectie, duidelijke headline, ondersteunende tekst, eigen visual/logo en een primaire CTA.
-- [ ] Laat de CTA naar een concrete vervolgstap gaan, zoals de kennisbank, quiz of contactpagina.
-- [ ] Voeg de missie toe: jongeren begrijpelijke en betrouwbare steun bieden bij mentale gezondheid.
-- [ ] Voeg de visie toe: een omgeving waarin jongeren eerder informatie en hulp durven zoeken.
-- [ ] Presenteer concrete impact met controleerbare cijfers en vermeld duidelijk de bron, meetperiode of projectstatus.
-- [ ] Gebruik geen verzonnen organisatiegegevens of impactcijfers als echte feiten; gebruik anders expliciet gelabelde doelstellingen of voorbeelddata.
-- [ ] Voeg een korte route naar hulp toe met een duidelijke disclaimer dat MindBloom geen medische diagnose of vervanging voor professionele hulp biedt.
+- [x] Bouw de homepage met een rustige hero-sectie, duidelijke headline, ondersteunende tekst, eigen visual/logo en een primaire CTA.
+- [x] Laat de CTA naar een concrete vervolgstap gaan, zoals de kennisbank, quiz of contactpagina.
+- [x] Voeg de missie toe: jongeren begrijpelijke en betrouwbare steun bieden bij mentale gezondheid.
+- [x] Voeg de visie toe: een omgeving waarin jongeren eerder informatie en hulp durven zoeken.
+- [x] Presenteer concrete projecten en maatschappelijke context met controleerbare cijfers, bronvermelding en projectstatus. De homepage toont Sciensano-cijfers over angst- en depressieve symptomen (oktober 2025), inclusief bron en onderzoeksbeperkingen. Daarnaast beschrijft MindBloom de concrete onderdelen van het platform (informatie over mentale gezondheid, kennisbank en zelfzorgquiz) en drie doelstellingen. Er worden geen eigen maatschappelijke impactresultaten geclaimd zonder metingen.
+- [x] Gebruik geen verzonnen organisatiegegevens of impactcijfers als echte feiten; gebruik anders expliciet gelabelde doelstellingen of voorbeelddata.
+- [x] Voeg een korte route naar hulp toe met een duidelijke disclaimer dat MindBloom geen medische diagnose of vervanging voor professionele hulp biedt.
 
 **Controle vóór de PR:** responsive visuele controle, CTA-navigatie, screenreader-benaming van de hero en controle op feitelijke bronvermelding.
 

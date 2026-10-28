@@ -138,6 +138,14 @@
     outline: 3px solid #2f6f57;
     outline-offset: 3px;
   }
+  ::selection {
+    background-color: rgb(220 239 217 / 65%);
+    color: #1f2937;
+  }
+  ::-moz-selection {
+    background-color: rgb(220 239 217 / 65%);
+    color: #1f2937;
+  }
   .skip-link {
     pointer-events: none;
     transform: translateX(-50%);
