@@ -27,13 +27,12 @@ Deze roadmap volgt de opdracht uit [`opgave/readme.md`](./opgave/readme.md), [`o
 - [x] De React Compiler is geconfigureerd in [`project/vite.config.ts`](./project/vite.config.ts).
 - [x] Oxlint is als linter geïnstalleerd en heeft een configuratie in [`project/.oxlintrc.json`](./project/.oxlintrc.json).
 
-### Nog niet uitgevoerd
+### Openstaand na Fase 1
 
-- [ ] React Router daadwerkelijk aansluiten op de applicatie en de zeven pagina's bouwen.
-- [ ] De MindBloom-branding, inhoud, formulieren, quiz en juridische pagina's toevoegen.
+- [ ] De inhoudelijke pagina's, formulieren, quiz en volledige juridische teksten uit de volgende fases toevoegen.
 - [ ] Playwright en `@axe-core/playwright` toevoegen wanneer de applicatie klaar is voor E2E-testen.
 - [ ] GitHub Actions, Netlify en branch protection configureren.
-- [ ] De einddocumentatie en reflectie aanvullen in [`README.md`](./README.md).
+- [ ] De einddocumentatie en reflectie verder aanvullen in [`README.md`](./README.md).
 
 ## Werkwijze per feature
 
@@ -52,28 +51,28 @@ Voor elke fase:
 
 **Branch:** `feature/mindbloom-foundation`
 
-- [ ] Bevestig de hoofdstructuur binnen `project/src/` en maak herbruikbare mappen voor pagina's, componenten, data, hooks en types.
-- [ ] Sluit React Router aan met een gedeelde layout, semantische `header`, `nav`, `main` en `footer`.
-- [ ] Definieer de zeven hoofd-routes:
-  - [ ] Home
-  - [ ] Stress & Angst
-  - [ ] Slaap & Herstel
-  - [ ] Kennisbank
-  - [ ] Nieuws & Projecten
-  - [ ] Zelfzorg & Quiz
-  - [ ] Over Ons & Contact
-- [ ] Definieer duidelijk bereikbare juridische routes `/privacy` (Privacyverklaring) en `/cookies` (Cookieverklaring), ook buiten de zeven hoofd-routes.
-- [ ] Voeg een duidelijke 404-pagina en een bruikbare fallback voor onbekende routes toe.
-- [ ] Ontwerp de MindBloom-branding met een origineel logo als eigen SVG of WebP, zonder auteursrechtelijk beschermde assets te kopiëren.
-- [ ] Leg het kleurpalet vast: primary `#2F6F57`, secondary `#7FB089`, accent `#DCEFD9`, achtergrond `#F7FBF7` en tekst `#1F2937`.
-- [ ] Controleer kleurcontrast op normale en grote tekst volgens WCAG 2.1 AA.
-- [ ] Bouw een mobile-first basislayout vanaf 320px, met consistente typografie, spacing, containerbreedtes en zichtbare focusindicatoren.
-- [ ] Maak herbruikbare componenten voor navigatie, footer, buttons, cards, breadcrumbs, alerts en skip-link.
-- [ ] Zorg dat alle links, knoppen en navigatiemenu's volledig zonder muis bedienbaar zijn met Tab, Shift+Tab, Enter en Space.
-- [ ] Controleer dat Tab en Shift+Tab in elke layout een logische en zichtbare focusvolgorde volgen, zonder focusvallen.
-- [ ] Zorg dat geopende mobiele menu's, dropdowns en andere tijdelijke overlays met Escape sluiten en de focus correct terugbrengen waar dit van toepassing is.
-- [ ] Zorg dat alle interactieve elementen een altijd duidelijk zichtbare focusindicator hebben die aan WCAG 2.1 AA voldoet.
-- [ ] Controleer toetsenbordbediening, focusvolgorde, semantische landmarks en reduced-motion gedrag.
+- [x] Bevestig de cursusstructuur binnen `project/src/` met de mappen `pages/`, `components/`, `navigation/`, `layouts/` en `hooks/`.
+- [x] Sluit React Router aan met een gedeelde layout, semantische `header`, `nav`, `main` en `footer`.
+- [x] Definieer de zeven hoofd-routes:
+  - [x] Home
+  - [x] Stress & Angst
+  - [x] Slaap & Herstel
+  - [x] Kennisbank
+  - [x] Nieuws & Projecten
+  - [x] Zelfzorg & Quiz
+  - [x] Over Ons & Contact
+- [x] Definieer duidelijk bereikbare juridische routes `/privacy` (Privacyverklaring) en `/cookies` (Cookieverklaring), ook buiten de zeven hoofd-routes.
+- [x] Voeg een duidelijke 404-pagina en een bruikbare fallback voor onbekende routes toe.
+- [x] Ontwerp de MindBloom-branding met een origineel logo als eigen SVG of WebP, zonder auteursrechtelijk beschermde assets te kopiëren.
+- [x] Leg het kleurpalet vast: primary `#2F6F57`, secondary `#7FB089`, accent `#DCEFD9`, achtergrond `#FAFCF9` en tekst `#1F2937`.
+- [x] Controleer kleurcontrast op normale en grote tekst volgens WCAG 2.1 AA met een vastgelegde controle. De gebruikte tekst- en focuskleuren halen minimaal 5,01:1; de laagste relevante ratio is de footerlink op de footerachtergrond.
+- [x] Bouw een mobile-first basislayout vanaf 320px, met consistente typografie, spacing, containerbreedtes en zichtbare focusindicatoren.
+- [x] Maak herbruikbare componenten voor navigatie, footer, buttons en skip-link. Cards, breadcrumbs en alerts worden toegevoegd wanneer een volgende feature ze nodig heeft.
+- [x] Zorg dat alle links, knoppen en navigatiemenu's volledig zonder muis bedienbaar zijn met Tab, Shift+Tab, Enter en Space. Tab, Shift+Tab en Enter zijn handmatig gecontroleerd; Space opent en sluit het mobiele menu. Gewone navigatielinks gebruiken Enter.
+- [x] Controleer dat Tab en Shift+Tab in elke layout een logische en zichtbare focusvolgorde volgen, zonder focusvallen.
+- [x] Zorg dat geopende mobiele menu's, dropdowns en andere tijdelijke overlays met Escape sluiten en de focus correct terugbrengen waar dit van toepassing is.
+- [x] Zorg dat alle interactieve elementen een altijd duidelijk zichtbare focusindicator hebben die aan WCAG 2.1 AA voldoet.
+- [x] Controleer toetsenbordbediening, focusvolgorde, semantische landmarks en reduced-motion gedrag. De fase-1-controle is uitgevoerd; uitgebreide toegankelijkheidstesten met Playwright, axe en screenreader blijven gepland voor Fase 8 en 9.
 
 **Controle vóór de PR:** TypeScript-build, Oxlint, handmatige routecheck op 320px en desktop, toetsenbordcheck en contrastcheck.
 
