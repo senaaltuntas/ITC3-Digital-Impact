@@ -108,13 +108,13 @@ Voor elke fase:
 
 **Branch:** `feature/knowledge-base`
 
-- [ ] Bouw de Kennisbank met artikelen of informatiekaarten over stress, angst, hyperventilatie, slaap en zelfzorg.
-- [ ] Voeg categorieën of filters toe die ook met toetsenbord en screenreader bruikbaar zijn.
-- [ ] Voeg een FAQ toe met native, toegankelijke disclosure-elementen of een correct ARIA-patroon.
-- [ ] Voeg downloadbare hulpmiddelen toe, bijvoorbeeld een ademhalingskaart, slaapdagboek of zelfzorg-checklist.
-- [ ] Controleer dat downloads een duidelijke naam, bestandstype en korte inhoudsbeschrijving hebben.
-- [ ] Vermeld bronnen bij artikelen, FAQ-antwoorden en downloads.
-- [ ] Voeg een niet-diagnostische disclaimer en hulpverwijzing toe aan de kennisbank.
+- [x] Bouw de Kennisbank met artikelen of informatiekaarten over stress, angst, hyperventilatie, slaap en zelfzorg.
+- [x] Voeg categorieën of filters toe die ook met toetsenbord en screenreader bruikbaar zijn.
+- [x] Voeg een FAQ toe met native, toegankelijke disclosure-elementen of een correct ARIA-patroon.
+- [x] Voeg downloadbare hulpmiddelen toe, bijvoorbeeld een ademhalingskaart, slaapdagboek of zelfzorg-checklist.
+- [x] Controleer dat downloads een duidelijke naam, bestandstype en korte inhoudsbeschrijving hebben.
+- [x] Vermeld bronnen bij artikelen, FAQ-antwoorden en downloads.
+- [x] Voeg een niet-diagnostische disclaimer en hulpverwijzing toe aan de kennisbank.
 
 **Controle vóór de PR:** downloadlinks, FAQ-bediening met toetsenbord, focusbeheer, bronvermelding en toegankelijkheid van documenten.
 
