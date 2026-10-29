@@ -94,13 +94,13 @@ Voor elke fase:
 
 **Branch:** `feature/mental-health-topics`
 
-- [ ] Bouw de pagina Stress & Angst met begrijpelijke uitleg over stress, angst en hyperventilatie.
-- [ ] Geef laagdrempelige zelfzorgtips en een duidelijke grens tussen algemene informatie en professionele hulp.
-- [ ] Bouw de pagina Slaap & Herstel met informatie over slaapgewoonten, herstel en wanneer hulp zoeken verstandig is.
-- [ ] Voeg waarschuwingen en hulpverwijzingen toe waar de inhoud gevoelig kan zijn.
-- [ ] Onderbouw medische en psychologische informatie met betrouwbare bronnen, zoals overheid, wetenschappelijk onderzoek of erkende organisaties.
-- [ ] Toon bronverwijzingen duidelijk bij de relevante inhoud en registreer publicatie- of raadpleegdatum waar nodig.
-- [ ] Maak alle informatieve secties scanbaar met duidelijke koppen, korte alinea's, lijsten en voldoende witruimte.
+- [x] Bouw de pagina Stress & Angst met begrijpelijke uitleg over stress, angst en hyperventilatie.
+- [x] Geef laagdrempelige zelfzorgtips en een duidelijke grens tussen algemene informatie en professionele hulp.
+- [x] Bouw de pagina Slaap & Herstel met informatie over slaapgewoonten, herstel en wanneer hulp zoeken verstandig is.
+- [x] Voeg waarschuwingen en hulpverwijzingen toe waar de inhoud gevoelig kan zijn.
+- [x] Onderbouw medische en psychologische informatie met betrouwbare bronnen, zoals overheid, wetenschappelijk onderzoek of erkende organisaties.
+- [x] Toon bronverwijzingen duidelijk bij de relevante inhoud en registreer publicatie- of raadpleegdatum waar nodig.
+- [x] Maak alle informatieve secties scanbaar met duidelijke koppen, korte alinea's, lijsten en voldoende witruimte.
 
 **Controle vóór de PR:** inhoudelijke broncontrole, linkcheck, leesbaarheid op B1-niveau, toetsenbordnavigatie en mobiele weergave.
 

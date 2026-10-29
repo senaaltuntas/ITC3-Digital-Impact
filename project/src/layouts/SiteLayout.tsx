@@ -17,7 +17,9 @@ export function SiteLayout() {
     }
 
     previousPathRef.current = location.pathname
-    mainContentRef.current?.focus()
+
+    mainContentRef.current?.focus({preventScroll: true})
+    window.scrollTo({top: 0, left: 0, behavior: 'instant'})
   }, [location.pathname])
 
   return (
