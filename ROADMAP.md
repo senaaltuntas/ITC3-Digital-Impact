@@ -136,15 +136,15 @@ Voor elke fase:
 
 **Branch:** `feature/self-care-quiz`
 
-- [ ] Bouw de pagina Zelfzorg & Quiz met haalbare, niet-veroordelende zelfzorgsuggesties.
-- [ ] Ontwerp een interactieve quiz of mini-game over mentale gezondheid die kennis en zelfreflectie stimuleert.
-- [ ] Zorg dat de quiz geen medische diagnose, risicoscore of behandeladvies claimt.
-- [ ] Voeg duidelijke vraagstatus, antwoordfeedback, voortgang en een opnieuw-starten-knop toe.
-- [ ] Maak elk quizonderdeel volledig zonder muis bedienbaar: gebruik Tab/Shift+Tab voor de logische volgorde en Enter/Space om antwoorden, navigatie en opnieuw starten te activeren.
-- [ ] Zorg dat quizdialogen, helpteksten of andere geopende tijdelijke onderdelen met Escape sluiten waar dit van toepassing is, met correct focusbeheer.
+- [x] Bouw de pagina Zelfzorg & Quiz met haalbare, niet-veroordelende zelfzorgsuggesties.
+- [x] Ontwerp een interactieve quiz of mini-game over mentale gezondheid die kennis en zelfreflectie stimuleert.
+- [x] Zorg dat de quiz geen medische diagnose, risicoscore of behandeladvies claimt.
+- [x] Voeg duidelijke vraagstatus, antwoordfeedback, voortgang en een opnieuw-starten-knop toe.
+- [x] Maak elk quizonderdeel volledig zonder muis bedienbaar: gebruik Tab/Shift+Tab voor de logische volgorde en Enter/Space om antwoorden, navigatie en opnieuw starten te activeren.
+- [x] Zorg dat quizdialogen, helpteksten of andere geopende tijdelijke onderdelen met Escape sluiten waar dit van toepassing is, met correct focusbeheer.
 - [ ] Maak de quiz bruikbaar zonder kleur als enige betekenisdrager en geef vraagstatus, voortgang en feedback ook programmatisch door aan screenreaders.
-- [ ] Voeg aan het resultaat een passende disclaimer en verwijzing naar professionele hulp of betrouwbare bronnen toe.
-- [ ] Houd quizdata lokaal en verzamel geen persoonsgegevens zonder expliciete noodzaak en toestemming.
+- [x] Voeg aan het resultaat een passende disclaimer en verwijzing naar professionele hulp of betrouwbare bronnen toe.
+- [x] Houd quizdata lokaal en verzamel geen persoonsgegevens zonder expliciete noodzaak en toestemming.
 
 **Controle vóór de PR:** correcte score- en resetlogica, foutloze voortgang, toetsenbord- en screenreader-flow, mobiele bediening en niet-diagnostische formulering.
 
