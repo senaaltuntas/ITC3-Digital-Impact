@@ -122,13 +122,13 @@ Voor elke fase:
 
 **Branch:** `feature/news-projects-action`
 
-- [ ] Bouw de pagina Nieuws & Projecten met actuele berichten, projectkaarten, datum, status en bron.
-- [ ] Maak onderscheid tussen nieuws, eigen projectupdates en toekomstige plannen.
-- [ ] Zorg dat actualiteiten feitelijk, controleerbaar en niet misleidend zijn.
-- [ ] Voeg een actieblok toe met mogelijkheden voor vrijwilligerswerk, samenwerking, donatie of een petitie.
-- [ ] Beschrijf per actie wat iemand kan doen, voor wie dit bedoeld is en wat de volgende stap is.
-- [ ] Voeg een laagdrempelig vrijwilligers- of interessepad toe dat naar het contactformulier leidt.
-- [ ] Maak externe links herkenbaar en laat ze veilig en toegankelijk openen.
+- [x] Bouw de pagina Nieuws & Projecten met actuele berichten, projectkaarten, datum, status en bron.
+- [x] Maak onderscheid tussen nieuws, eigen projectupdates en toekomstige plannen.
+- [x] Zorg dat actualiteiten feitelijk, controleerbaar en niet misleidend zijn.
+- [x] Voeg een actieblok toe met mogelijkheden voor vrijwilligerswerk, samenwerking, donatie of een petitie.
+- [x] Beschrijf per actie wat iemand kan doen, voor wie dit bedoeld is en wat de volgende stap is.
+- [x] Voeg een laagdrempelig vrijwilligers- of interessepad toe dat naar het contactformulier leidt.
+- [x] Maak externe links herkenbaar en laat ze veilig en toegankelijk openen.
 
 **Controle vóór de PR:** navigatie vanaf nieuws en actie-CTA's, linkstatussen, toetsenbordbediening en controle op rechten/licenties van media.
 
