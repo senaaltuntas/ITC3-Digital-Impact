@@ -56,11 +56,11 @@ const projects: Project[] = [
     link: {label: 'Bekijk de hulpmiddelen', to: '/kennisbank#hulpmiddelen'},
   },
   {
-    status: 'In ontwikkeling',
+    status: 'Beschikbaar op MindBloom',
     title: 'Zelfzorgquiz',
     description:
-      'We werken aan een korte quiz die jongeren uitnodigt om over hun gewoonten na te denken. De quiz wordt geen medische test en stelt geen diagnose.',
-    link: {label: 'Bekijk de huidige projectpagina', to: '/zelfzorg-quiz'},
+      'De zelfzorgquiz laat jongeren nadenken over haalbare gewoonten en praktische situaties. De quiz is geen medische test en stelt geen diagnose.',
+    link: {label: 'Doe de zelfzorgquiz', to: '/zelfzorg-quiz'},
   },
   {
     status: 'Idee voor later',
