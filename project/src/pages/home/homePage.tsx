@@ -11,7 +11,7 @@ function HomePage() {
         className="relative isolate min-h-[38rem] overflow-hidden max-[359px]:min-h-[34rem] sm:min-h-[42rem] lg:min-h-[46rem]"
       >
         <img
-          alt="Zacht ochtendlicht tussen hoge groene bomen"
+          alt=""
           className="absolute inset-0 -z-20 h-full w-full object-cover object-[62%_center]"
           src="/mindbloom-hero.jpg"
         />
@@ -140,6 +140,7 @@ function HomePage() {
             rel="noopener noreferrer"
           >
             Bron: Sciensano – BELHEALTH, oktober 2025
+            <span className="sr-only"> (opent in een nieuw tabblad)</span>
           </a>
 
           {/* Uitleg over wat MindBloom biedt */}

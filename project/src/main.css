@@ -191,17 +191,20 @@
     color: #1f2937;
     font-weight: 650;
   }
-  @media (prefers-reduced-motion: reduce) {
-    .nav-link-label::after,
-    .footer-link {
-      transition: none;
-    }
-  }
+  
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
-    *, *::before, *::after {
+
+    .nav-link-label::after,
+    .footer-link {
+      transition: none;
+    }
+
+    *,
+    *::before,
+    *::after {
       transition-duration: 0.01ms !important;
       animation-duration: 0.01ms !important;
       animation-iteration-count: 1 !important;

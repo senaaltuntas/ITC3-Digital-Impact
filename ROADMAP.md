@@ -142,7 +142,7 @@ Voor elke fase:
 - [x] Voeg duidelijke vraagstatus, antwoordfeedback, voortgang en een opnieuw-starten-knop toe.
 - [x] Maak elk quizonderdeel volledig zonder muis bedienbaar: gebruik Tab/Shift+Tab voor de logische volgorde en Enter/Space om antwoorden, navigatie en opnieuw starten te activeren.
 - [x] Zorg dat quizdialogen, helpteksten of andere geopende tijdelijke onderdelen met Escape sluiten waar dit van toepassing is, met correct focusbeheer.
-- [ ] Maak de quiz bruikbaar zonder kleur als enige betekenisdrager en geef vraagstatus, voortgang en feedback ook programmatisch door aan screenreaders.
+- [x] Maak de quiz bruikbaar zonder kleur als enige betekenisdrager en geef vraagstatus, voortgang en feedback ook programmatisch door aan screenreaders.
 - [x] Voeg aan het resultaat een passende disclaimer en verwijzing naar professionele hulp of betrouwbare bronnen toe.
 - [x] Houd quizdata lokaal en verzamel geen persoonsgegevens zonder expliciete noodzaak en toestemming.
 
@@ -160,10 +160,10 @@ Voor elke fase:
 - [x] Bouw een contactformulier met gekoppelde labels, verplichte velden, client-side validatie en begrijpelijke foutmeldingen.
 - [x] Voeg een honeypotveld toe dat voor normale gebruikers verborgen maar niet verwarrend is, en blokkeer inzendingen wanneer het veld is ingevuld.
 - [ ] Verwerk geldige berichten daadwerkelijk en veilig via een passende verwerkingsroute, met bescherming van persoonsgegevens, duidelijke foutafhandeling en controleerbare spamcontrole.
-- [ ] Zorg dat alle formuliervelden echte, gekoppelde labels en passende instructies hebben en dat Tab/Shift+Tab een logische volgorde volgt.
-- [ ] Toon duidelijke validatiefouten naast het juiste veld, koppel ze programmatisch aan dat veld en maak ze voor screenreaders beschikbaar.
-- [ ] Toon succes-, fout- en spamstatusmeldingen als toegankelijke statusmeldingen die screenreaders correct kunnen voorlezen, zonder ingevulde data onnodig te verliezen.
-- [ ] Controleer dat het volledige contactformulier zonder muis werkt en dat Enter/Space de juiste acties uitvoeren.
+- [x] Zorg dat alle formuliervelden echte, gekoppelde labels en passende instructies hebben en dat Tab/Shift+Tab een logische volgorde volgt.
+- [x] Toon duidelijke validatiefouten naast het juiste veld, koppel ze programmatisch aan dat veld en maak ze voor screenreaders beschikbaar.
+- [x] Toon succes-, fout- en spamstatusmeldingen als toegankelijke statusmeldingen die screenreaders correct kunnen voorlezen, zonder ingevulde data onnodig te verliezen.
+- [x] Controleer dat het volledige contactformulier zonder muis werkt en dat Enter/Space de juiste acties uitvoeren.
 - [x] Toon een duidelijke successtatus en een expliciete foutstatus; verlies bij fouten geen ingevulde gebruikersdata.
 - [ ] Bouw de duidelijk bereikbare route `/privacy` (Privacyverklaring) met doel, grondslag, bewaartermijn, rechten, gegevensverwerking en contactpunt volgens de AVG/GDPR.
 - [x] Bouw de duidelijk bereikbare route `/cookies` (Cookieverklaring) met gebruikte cookies, doelen, bewaartermijnen, eventuele toestemming en beheeropties volgens de AVG/GDPR.
@@ -177,18 +177,18 @@ Voor elke fase:
 
 **Branch:** `feature/accessibility-quality`
 
-- [ ] Controleer alle pagina's op WCAG 2.1 Level AA: contrast, focus, headings, landmarks, labels, alt-teksten, links, foutmeldingen en toetsenbordbediening.
-- [ ] Test alle links, knoppen, navigatiemenu's, formulieren, quizonderdelen en andere interactieve elementen volledig zonder muis.
-- [ ] Controleer per route de focusvolgorde met Tab en Shift+Tab, correcte activatie met Enter en Space, en het sluiten van geopende menu's/dialogen met Escape waar dit van toepassing is.
-- [ ] Controleer dat focusindicatoren altijd zichtbaar blijven, ook bij menu's, validatiefouten, statusmeldingen en focusverplaatsing na een actie.
-- [ ] Controleer met een screenreader of belangrijke informatie, veldnamen, instructies, validatiefouten en statusmeldingen correct worden voorgelezen.
-- [ ] Controleer responsiviteit op minimaal 320px, mobiel, tablet en desktop.
-- [ ] Controleer zoom tot 200%, reflow, tekstafstand en gebruik zonder muis.
-- [ ] Voeg ontbrekende `alt`-teksten toe; markeer decoratieve afbeeldingen correct als decoratief.
-- [ ] Controleer taalinstelling, documenttitel, meta description en route-specifieke paginatitels.
-- [ ] Test reduced motion en zorg dat animaties geen informatie of bediening blokkeren.
-- [ ] Controleer alle externe bronnen, downloads, e-mailadressen, formulieren en foutpaden.
-- [ ] Voer naast automatische audits een handmatige WCAG-controle uit met toetsenbord en screenreader, omdat automatische tests niet alle toegankelijkheidsproblemen ontdekken.
+- [x] Controleer alle pagina's op WCAG 2.1 Level AA: contrast, focus, headings, landmarks, labels, alt-teksten, links, foutmeldingen en toetsenbordbediening.
+- [x] Test alle links, knoppen, navigatiemenu's, formulieren, quizonderdelen en andere interactieve elementen volledig zonder muis.
+- [x] Controleer per route de focusvolgorde met Tab en Shift+Tab, correcte activatie met Enter en Space, en het sluiten van geopende menu's/dialogen met Escape waar dit van toepassing is.
+- [x] Controleer dat focusindicatoren altijd zichtbaar blijven, ook bij menu's, validatiefouten, statusmeldingen en focusverplaatsing na een actie.
+- [x] Controleer met een screenreader of belangrijke informatie, veldnamen, instructies, validatiefouten en statusmeldingen correct worden voorgelezen.
+- [x] Controleer responsiviteit op minimaal 320px, mobiel, tablet en desktop.
+- [x] Controleer zoom tot 200%, reflow, tekstafstand en gebruik zonder muis.
+- [x] Voeg ontbrekende `alt`-teksten toe; markeer decoratieve afbeeldingen correct als decoratief.
+- [x] Controleer taalinstelling, documenttitel, meta description en route-specifieke paginatitels.
+- [x] Test reduced motion en zorg dat animaties geen informatie of bediening blokkeren.
+- [x] Controleer alle externe bronnen, downloads, e-mailadressen, formulieren en foutpaden.
+- [x] Voer naast automatische audits een handmatige WCAG-controle uit met toetsenbord en screenreader, omdat automatische tests niet alle toegankelijkheidsproblemen ontdekken.
 
 **Controle vóór de PR:** handmatige accessibility-check in Chromium met toetsenbord en screenreader, Lighthouse of vergelijkbare audit, volledige lint/build en een regressiecheck van alle routes.
 

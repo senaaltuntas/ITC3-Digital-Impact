@@ -482,6 +482,7 @@ function ZelfzorgQuizPage() {
               target="_blank"
             >
               Thuisarts.nl over stress
+              <span className="sr-only"> (opent in een nieuw tabblad)</span>
             </a>
             .
           </p>

@@ -1,5 +1,5 @@
 import {useEffect, useRef, useState} from 'react'
-import {NavLink, useLocation} from 'react-router'
+import {NavLink} from 'react-router'
 
 const navigationItems = [
   {label: 'Home', path: '/'},
@@ -15,7 +15,6 @@ export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
   const menuButtonRef = useRef<HTMLButtonElement>(null)
   const firstLinkRef = useRef<HTMLAnchorElement>(null)
-  const location = useLocation()
 
   useEffect(() => {
     if (isOpen) {
@@ -41,10 +40,6 @@ export function Navbar() {
       document.removeEventListener('keydown', handleEscape)
     }
   }, [isOpen])
-
-  useEffect(() => {
-    setIsOpen(false)
-  }, [location.pathname])
 
   return (
     <nav aria-label="Hoofdnavigatie" className="relative w-auto">

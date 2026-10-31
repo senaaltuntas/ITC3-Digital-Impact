@@ -1,5 +1,5 @@
-import {useState} from 'react'
-import {Link} from 'react-router'
+import {useState, useEffect} from 'react'
+import {Link, useLocation} from 'react-router'
 import {StudentHelpSection} from '@/components/TopicPageParts'
 import {useDocumentTitle} from '@/hooks/useDocumentTitle'
 
@@ -190,13 +190,31 @@ const downloads = [
   },
 ]
 
+
 function KennisbankPage() {
   const [selectedCategory, setSelectedCategory] = useState<Category>('Alles')
+  const location = useLocation()
+
   const visibleArticles = selectedCategory === 'Alles'
     ? articles
     : articles.filter((article) => article.category === selectedCategory)
 
   useDocumentTitle('Kennisbank')
+
+  // Verplaats de focus naar de downloads bij hashnavigatie.
+  useEffect(() => {
+    if (location.hash !== '#hulpmiddelen') return
+
+    const section = document.getElementById('hulpmiddelen')
+
+    if (!section) return
+
+    section.focus({preventScroll: true})
+    section.scrollIntoView({
+      behavior: 'instant',
+      block: 'start',
+    })
+  }, [location.hash])
 
   return (
     <article className="space-y-12 sm:space-y-16">
@@ -265,6 +283,7 @@ className={`py-8 sm:py-10 ${
                   ))}
                   <a className="font-semibold text-[#2F6F57] underline decoration-[#7FB089] underline-offset-4 focus:outline-none focus:ring-2 focus:ring-[#2F6F57] focus:ring-offset-2" href={article.source.href} rel="noopener noreferrer" target="_blank">
                     Bron: {article.source.label}
+                    <span className="sr-only"> (opent in een nieuw tabblad)</span>
                   </a>
                 </div>
               </article>
@@ -307,21 +326,27 @@ className={`py-8 sm:py-10 ${
                 Bron: {faq.source.label}
               </Link>
             ) : (
-              <a
-                href={faq.source.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 inline-block text-sm font-semibold text-[#2F6F57] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2F6F57]"
-              >
-                Bron: {faq.source.label}
-              </a>
+            <a
+              href={faq.source.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-block text-sm font-semibold text-[#2F6F57] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2F6F57]"
+            >
+              Bron: {faq.source.label}
+              <span className="sr-only"> (opent in een nieuw tabblad)</span>
+            </a>
             )}
             </details>
           ))}
         </div>
       </section>
 
-      <section aria-labelledby="downloads-title" id="hulpmiddelen">
+        <section
+          aria-labelledby="downloads-title"
+          id="hulpmiddelen"
+          tabIndex={-1}
+          className="scroll-mt-24 focus:outline-none"
+        >
         <p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#2F6F57]">03 · Zelf aan de slag</p>
         <h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#1F2937]" id="downloads-title">Hulpmiddelen om te downloaden</h2>
         <p className="mt-5 max-w-3xl leading-7 text-[#1F2937]/85">
