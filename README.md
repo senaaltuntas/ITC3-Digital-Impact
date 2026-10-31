@@ -82,10 +82,20 @@ pnpm 10.16.1, installeert vanuit `project/` met
 voert lint, build en beide bestaande Playwright-projecten uit. Bij een fout worden
 het HTML-rapport en de relevante testresultaten als artifacts bewaard.
 
+Na een geslaagde lint-, build- en Playwright-run op een push naar `main`
+deployt dezelfde workflow de bestaande `project/dist` automatisch naar Netlify.
+De deployment gebruikt `NETLIFY_SITE_ID` en `NETLIFY_AUTH_TOKEN` als GitHub
+Actions-secrets en voert geen productie-deployment uit vanuit Pull Requests.
+De Netlify CLI is vastgelegd als devDependency in `project/package.json` en het
+lockfile. Stel beide secrets handmatig in via de repository-instellingen van
+GitHub voordat je deze stap inschakelt.
+
 De Netlify-instellingen staan in [`netlify.toml`](./netlify.toml). De base directory
 is `project`, het buildcommando is `pnpm build` en de publish directory is
 `dist` binnen die base directory (`project/dist` vanaf de repositoryroot). De
-SPA-fallback stuurt onbekende routes naar `index.html`; bestaande statische
+SPA-fallback staat zowel in `netlify.toml` als in
+[`project/public/_redirects`](./project/public/_redirects), zodat ook een CLI-
+deployment onbekende routes naar `index.html` stuurt. Bestaande statische
 bestanden, downloads en afbeeldingen blijven rechtstreeks beschikbaar.
 
 Voor branch protection moet je in GitHub handmatig voor `main` Pull Requests en
