@@ -30,7 +30,7 @@ Deze roadmap volgt de opdracht uit [`opgave/readme.md`](./opgave/readme.md), [`o
 ### Openstaand na Fase 1
 
 - [ ] De inhoudelijke pagina's, formulieren, quiz en volledige juridische teksten uit de volgende fases toevoegen.
-- [ ] Playwright en `@axe-core/playwright` toevoegen wanneer de applicatie klaar is voor E2E-testen.
+- [x] Playwright en `@axe-core/playwright` toevoegen wanneer de applicatie klaar is voor E2E-testen.
 - [ ] GitHub Actions, Netlify en branch protection configureren.
 - [ ] De einddocumentatie en reflectie verder aanvullen in [`README.md`](./README.md).
 
@@ -196,20 +196,20 @@ Voor elke fase:
 
 **Branch:** `feature/playwright-tests`
 
-- [ ] Voeg Playwright als dev dependency toe en maak een `playwright.config.ts` met de lokale Vite-server als `webServer`.
-- [ ] Configureer minimaal Chromium en een mobiele viewport; voeg Firefox/WebKit toe als de beschikbare CI-tijd dit toelaat.
-- [ ] Voeg `@axe-core/playwright` toe voor automatische toegankelijkheidscontroles.
-- [ ] Schrijf `tests/navigation.spec.ts` voor de navigatie naar alle zeven pagina's, actieve route en 404-route.
-- [ ] Schrijf `tests/form.spec.ts` voor lege/ongeldige invoer, correcte invoer en de honeypot-spamfilter.
-- [ ] Schrijf `tests/accessibility.spec.ts` voor de pagina's en kritieke flows met axe-regels plus expliciete controles op landmarks, labels en focus.
-- [ ] Voeg expliciete Playwright-toetsenbordtests toe voor links, knoppen en navigatiemenu's: Tab/Shift+Tab volgen de juiste volgorde en Enter/Space activeren de juiste bediening.
-- [ ] Test in Playwright het contactformulier volledig met toetsenbord, inclusief focusvolgorde, gekoppelde labels, validatiefouten, screenreader-vriendelijke statusmeldingen en honeypot-blokkade.
-- [ ] Test in Playwright de quiz volledig met toetsenbord, inclusief Tab/Shift+Tab, Enter/Space, vraagstatus, antwoordfeedback, resetten en Escape waar van toepassing.
-- [ ] Test dat geopende menu's en dialoogvensters met Escape sluiten en focus correct terugkeert waar dit van toepassing is.
-- [ ] Test de quizflow, antwoordfeedback en resetten.
-- [ ] Test mobiele navigatie, CTA's, downloads en contactlinks.
-- [ ] Voeg testdata en selectors toe volgens stabiele rol-, label- en tekstselectors; vermijd onnodige CSS-selectors.
-- [ ] Documenteer lokaal uitvoeren, UI-mode, headless mode en rapport bekijken in [`README.md`](./README.md).
+- [x] Voeg Playwright als dev dependency toe en maak een `playwright.config.ts` met de lokale Vite-server als `webServer`.
+- [x] Configureer minimaal Chromium en een mobiele viewport; voeg Firefox/WebKit toe als de beschikbare CI-tijd dit toelaat.
+- [x] Voeg `@axe-core/playwright` toe voor automatische toegankelijkheidscontroles.
+- [x] Schrijf `tests/navigation.spec.ts` voor de navigatie naar alle zeven pagina's, actieve route en 404-route.
+- [x] Schrijf `tests/form.spec.ts` voor lege/ongeldige invoer, correcte invoer en de honeypot-spamfilter.
+- [x] Schrijf `tests/accessibility.spec.ts` voor de pagina's en kritieke flows met axe-regels plus expliciete controles op landmarks, labels en focus.
+- [x] Voeg expliciete Playwright-toetsenbordtests toe voor links, knoppen en navigatiemenu's: Tab/Shift+Tab volgen de juiste volgorde en Enter/Space activeren de juiste bediening.
+- [x] Test in Playwright het contactformulier volledig met toetsenbord, inclusief focusvolgorde, gekoppelde labels, validatiefouten, screenreader-vriendelijke statusmeldingen en honeypot-blokkade.
+- [x] Test in Playwright de quiz volledig met toetsenbord, inclusief Tab/Shift+Tab, Enter/Space, vraagstatus, antwoordfeedback, resetten en Escape waar van toepassing.
+- [x] Test dat geopende menu's en dialoogvensters met Escape sluiten en focus correct terugkeert waar dit van toepassing is.
+- [x] Test de quizflow, antwoordfeedback en resetten.
+- [x] Test mobiele navigatie, CTA's, downloads en contactlinks.
+- [x] Voeg testdata en selectors toe volgens stabiele rol-, label- en tekstselectors; vermijd onnodige CSS-selectors.
+- [x] Documenteer lokaal uitvoeren, UI-mode, headless mode en rapport bekijken in [`README.md`](./README.md).
 
 **Controle vóór de PR:** `pnpm exec playwright test` geslaagd, inclusief mobiele tests en toegankelijkheidschecks.
 

@@ -24,8 +24,10 @@ De inhoudelijke pagina's zijn op dit moment nog placeholders. De kennisbank, con
 - React Router
 - Oxlint
 - pnpm
+- Playwright en `@axe-core/playwright`
 
-Playwright en `@axe-core/playwright` zijn nog niet toegevoegd; deze staan gepland voor een latere fase.
+De Playwright-suite gebruikt desktop Chromium en mobiele Chromium met een
+mobiele viewport. `@axe-core/playwright` voert WCAG 2.1 A- en AA-controles uit.
 
 ## Installatie en lokaal starten
 
@@ -39,16 +41,36 @@ pnpm dev
 
 Open daarna de lokale URL die Vite toont.
 
-## Controles
+## Controles en Playwright-tests
 
 Voer vanuit `project/` de volgende commando's uit:
 
 ```bash
 pnpm build
 pnpm lint
+pnpm exec playwright install chromium
+pnpm exec playwright test
 ```
 
-De handmatige Fase 1-controle omvat de zeven routes, mobiele navigatie, Tab, Shift+Tab, Enter, Escape, de skip-link en een viewport van 320px. Playwright- en axe-controles volgen zodra die tooling in een volgende fase is toegevoegd.
+`pnpm exec playwright install chromium` is eenmalig nodig op een nieuwe machine
+of CI-runner. De configuratie start lokaal automatisch de Vite-server op
+`http://127.0.0.1:4173`. Tests draaien standaard headless in beide projecten.
+
+Gerichte tests en UI-mode:
+
+```bash
+pnpm exec playwright test tests/navigation.spec.ts
+pnpm exec playwright test tests/form.spec.ts --project=chromium-mobile
+pnpm exec playwright test tests/accessibility.spec.ts --project=chromium-desktop
+pnpm exec playwright test --ui
+```
+
+Na een run staat het HTML-rapport in `playwright-report/`; open het met
+`pnpm exec playwright show-report`. Bij fouten bewaart Playwright automatisch
+een screenshot, trace en video in `test-results/`. De formulier-tests mocken
+de POST-response lokaal en testen dus geen echte Netlify-formulierontvangst.
+
+De handmatige Fase 1-controle omvat de zeven routes, mobiele navigatie, Tab, Shift+Tab, Enter, Escape, de skip-link en een viewport van 320px.
 
 ## AI-gebruik en ontwikkelkeuzes
 
@@ -66,4 +88,4 @@ De reflectie op moeilijke onderdelen, de volledig aangepaste gegenereerde code e
 - kennisbank, hulpmiddelen en quiz;
 - contactformulier met validatie en honeypot;
 - volledige juridische informatie;
-- Playwright-, axe-, CI- en deploymentcontroles.
+- CI- en deploymentcontroles; de lokale Playwright- en axe-suite is toegevoegd in Fase 9.
