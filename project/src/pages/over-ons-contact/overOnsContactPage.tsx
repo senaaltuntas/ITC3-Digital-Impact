@@ -173,7 +173,7 @@ function OverOnsContactPage() {
           Over MindBloom en contact
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-[#1F2937]/80 sm:text-xl">
-          MindBloom is een educatief schoolproject in ontwikkeling over mentale gezondheid bij jongeren en studenten.
+          MindBloom is een educatief schoolproject over mentale gezondheid bij jongeren en studenten.
           We maken informatie begrijpelijker en helpen bezoekers een passende volgende stap te vinden.
         </p>
       </header>
@@ -390,8 +390,8 @@ function OverOnsContactPage() {
           Stuur een bericht
         </h2>
         <p className="mt-5 max-w-3xl leading-7 text-[#1F2937]/85">
-          Heb je een vraag over het schoolproject of een suggestie voor de inhoud? Gebruik dit formulier. Deel geen
-          medische informatie en gebruik het formulier niet voor spoed.
+          Dit contactformulier is een werkende demonstratie voor het schoolproject. 
+          Gebruik uitsluitend fictieve testgegevens. Deel geen echte persoonsgegevens of medische informatie en gebruik het formulier niet voor spoed.
         </p>
 
         <form
@@ -464,7 +464,7 @@ function OverOnsContactPage() {
             {errors.message && <p className="mt-2 text-sm text-[#92400E]" id="message-error">{errors.message}</p>}
           </div>
           <p className="text-sm leading-6 text-[#1F2937]/75">
-            We gebruiken je naam, e-mailadres, onderwerp en bericht alleen om je vraag via de ingestelde formulierroute te behandelen.
+            Je inzending wordt opgeslagen in Netlify Forms en gebruikt om het schoolproject te testen of vragen erover te behandelen. Gebruik uitsluitend fictieve testgegevens.
             Lees ook de <Link className="font-semibold text-[#2F6F57] underline underline-offset-4" to="/privacy">privacyverklaring</Link>.
           </p>
           <button className="inline-flex min-h-12 items-center justify-center rounded-lg bg-[#2F6F57] px-5 py-3 font-semibold text-white transition hover:bg-[#245943] focus:outline-none focus:ring-2 focus:ring-[#2F6F57] focus:ring-offset-2 disabled:cursor-not-allowed disabled:bg-[#7FB089]" disabled={status === 'sending'} type="submit">
