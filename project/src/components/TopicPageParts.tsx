@@ -30,6 +30,7 @@ export function StudentHelpSection() {
             target="_blank"
           >
             STUVO van Thomas More
+            <span className="sr-only"> (opent in een nieuw tabblad)</span>
           </a>
           . Op de officiële website staat dat studenten er gratis en vertrouwelijke begeleidingsgesprekken kunnen
           krijgen, onder andere via de campussen Geel, Lier, Turnhout en Vorselaar.
@@ -58,6 +59,7 @@ export function SourcesSection({sources}: {sources: Source[]}) {
           <li key={source.href}>
             <a className={externalLinkClass} href={source.href} rel="noopener noreferrer" target="_blank">
               {source.label}
+              <span className="sr-only"> (opent in een nieuw tabblad)</span>
             </a>
           </li>
         ))}

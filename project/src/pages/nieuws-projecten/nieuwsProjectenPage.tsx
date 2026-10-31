@@ -34,7 +34,7 @@ const newsItems: NewsItem[] = [
     summary:
       'De campagne van de Wereldgezondheidsorganisatie (WHO) roept op om mensen met eigen ervaring met mentale gezondheidsproblemen serieus te betrekken. Hun kennis kan helpen om ondersteuning beter te laten aansluiten.',
     source: {
-      label: 'WHO – World Mental Health Day 2026 (opent in nieuw tabblad)',
+      label: 'WHO – World Mental Health Day 2026',
       href: 'https://www.who.int/en/campaigns/world-mental-health-day/2026',
     },
   },
@@ -96,8 +96,14 @@ const actions: Action[] = [
 
 function ExternalLink({source}: {source: ExternalSource}) {
   return (
-    <a className={externalLinkClass} href={source.href} rel="noopener noreferrer" target="_blank">
+    <a
+      className={externalLinkClass}
+      href={source.href}
+      rel="noopener noreferrer"
+      target="_blank"
+    >
       {source.label}
+      <span className="sr-only"> (opent in een nieuw tabblad)</span>
     </a>
   )
 }
@@ -184,20 +190,10 @@ function NieuwsProjectenPage() {
             </p>
 
             {project.link && (
-              <div className="mt-auto pt-6">
+              <div className="mt-auto pt-6">          
               <Link
                 className="inline-flex min-h-12 items-center justify-center rounded-lg bg-[#2F6F57] px-4 py-3 text-center font-semibold text-white transition-colors hover:bg-[#1F2937] focus:outline-none focus:ring-2 focus:ring-[#2F6F57] focus:ring-offset-2"
                 to={project.link.to}
-                onClick={() => {
-                  if (project.link?.to === '/kennisbank#hulpmiddelen') {
-                    setTimeout(() => {
-                      document.getElementById('hulpmiddelen')?.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start',
-                      })
-                    }, 100)
-                  }
-                }}
               >
                 {project.link.label}
               </Link>

@@ -101,7 +101,35 @@ function PrivacyPage() {
         </p>
       </section>
       <section aria-labelledby="privacy-rights-title" className="grid gap-8 md:grid-cols-[0.75fr_1.25fr] md:gap-16"><div><p className="text-sm font-semibold uppercase tracking-[0.16em] text-[#2F6F57]">04 · Jouw rechten</p><h2 className="mt-3 text-3xl font-semibold tracking-tight text-[#1F2937]" id="privacy-rights-title">Rechten volgens de AVG</h2></div><div className="space-y-5 leading-7 text-[#1F2937]/85"><p>Afhankelijk van de concrete verwerking kunnen bezoekers rechten hebben op inzage, verbetering, wissing, beperking, bezwaar en overdraagbaarheid. De juiste contactroute moet nog worden bevestigd.</p><p>Het fictieve demonstratieadres info@mindbloom.example.com is geen privacycontactpunt en ontvangt geen berichten. Neem vóór publicatie contact op met de verantwoordelijke die op deze pagina moet worden ingevuld. Je kunt ook informatie raadplegen bij de Gegevensbeschermingsautoriteit.</p></div></section>
-      <section aria-labelledby="privacy-sources-title" className="border-t border-[#7FB089]/50 pt-8"><h2 className="text-xl font-semibold text-[#1F2937]" id="privacy-sources-title">Betrouwbare richtlijnen</h2><ul className="mt-4 space-y-3 text-sm leading-6">{sources.map((source) => <li key={source.href}><a className="font-semibold text-[#2F6F57] underline decoration-[#7FB089] underline-offset-4" href={source.href} rel="noopener noreferrer" target="_blank">{source.label}</a></li>)}</ul></section>
+      <section
+        aria-labelledby="privacy-sources-title"
+        className="border-t border-[#7FB089]/50 pt-8"
+      >
+        <h2
+          className="text-xl font-semibold text-[#1F2937]"
+          id="privacy-sources-title"
+        >
+          Betrouwbare richtlijnen
+        </h2>
+
+        <ul className="mt-4 space-y-3 text-sm leading-6">
+          {sources.map((source) => (
+            <li key={source.href}>
+              <a
+                className="font-semibold text-[#2F6F57] underline decoration-[#7FB089] underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2F6F57]"
+                href={source.href}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                {source.label}
+                <span className="sr-only">
+                  {' '}(opent in een nieuw tabblad)
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
     </article>
   )
 }

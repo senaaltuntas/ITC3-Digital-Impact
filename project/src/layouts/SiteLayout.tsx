@@ -18,9 +18,15 @@ export function SiteLayout() {
 
     previousPathRef.current = location.pathname
 
+    // Bij een hashlink beheert de doelpagina zelf de focus.
+    if (location.hash) {
+      return
+    }
+
+    // Bij een gewone routewissel gaat de focus naar de hoofdinhoud.
     mainContentRef.current?.focus({preventScroll: true})
     window.scrollTo({top: 0, left: 0, behavior: 'instant'})
-  }, [location.pathname])
+  }, [location.pathname, location.hash])
 
   return (
     <div className="flex min-h-screen flex-col bg-[#FAFCF9] text-[#1F2937]">

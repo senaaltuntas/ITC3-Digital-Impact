@@ -275,33 +275,68 @@ function OverOnsContactPage() {
           zonder dat fictieve gegevens als echt worden voorgesteld.
         </p>
         <dl className="mt-8 grid gap-5 sm:grid-cols-3">
+          {/* Fysiek adres */}
           <div className="rounded-lg border border-[#7FB089]/50 bg-white p-5">
-            <dt className="font-semibold text-[#2F6F57]">Fysiek adres</dt>
+            <dt className="font-semibold text-[#2F6F57]">
+              Fysiek adres
+            </dt>
+
             <dd className="mt-2 leading-7 text-[#1F2937]/85">
-              Thomas More Campus Geel<br />
-              Kleinhoefstraat 4<br />
+              Thomas More Campus Geel
+              <br />
+              Kleinhoefstraat 4
+              <br />
               2440 Geel
-            </dd>
-            <p className="mt-3 text-sm leading-6 text-[#1F2937]/70">
-              Dit is alleen het campusadres in de onderwijscontext, niet het kantoor- of bezoekadres van MindBloom.
-              <a className="mt-2 inline-block font-semibold text-[#2F6F57] underline underline-offset-4 focus:outline-none focus:ring-2 focus:ring-[#2F6F57] focus:ring-offset-2" href="https://thomasmore.be/nl/campussen/studeren-geel" rel="noopener noreferrer" target="_blank">
+
+              <p className="mt-3 text-sm leading-6 text-[#1F2937]/70">
+                Dit is alleen het campusadres in de onderwijscontext,
+                niet het kantoor- of bezoekadres van MindBloom.
+              </p>
+
+              <a
+                className="mt-2 inline-block text-sm font-semibold text-[#2F6F57] underline underline-offset-4 focus:outline-none focus:ring-2 focus:ring-[#2F6F57] focus:ring-offset-2"
+                href="https://thomasmore.be/nl/campussen/studeren-geel"
+                rel="noopener noreferrer"
+                target="_blank"
+              >
                 Controleer het campusadres bij Thomas More
+                <span className="sr-only">
+                  {' '}(opent in een nieuw tabblad)
+                </span>
               </a>
-            </p>
+            </dd>
           </div>
+
+          {/* E-mailadres */}
           <div className="rounded-lg border border-[#7FB089]/50 bg-white p-5">
-            <dt className="font-semibold text-[#2F6F57]">E-mailadres</dt>
-            <dd className="mt-2 break-words leading-7 text-[#1F2937]/85">info@mindbloom.example.com</dd>
-            <p className="mt-3 text-sm leading-6 text-[#1F2937]/70">
-              Fictief demonstratieadres; dit adres ontvangt geen berichten. Gebruik het contactformulier hieronder.
-            </p>
+            <dt className="font-semibold text-[#2F6F57]">
+              E-mailadres
+            </dt>
+
+            <dd className="mt-2 break-words leading-7 text-[#1F2937]/85">
+              info@mindbloom.example.com
+
+              <p className="mt-3 text-sm leading-6 text-[#1F2937]/70">
+                Fictief demonstratieadres; dit adres ontvangt geen berichten.
+                Gebruik het contactformulier hieronder.
+              </p>
+            </dd>
           </div>
+
+          {/* KBO-nummer */}
           <div className="rounded-lg border border-[#7FB089]/50 bg-white p-5">
-            <dt className="font-semibold text-[#2F6F57]">KBO-nummer</dt>
-            <dd className="mt-2 leading-7 text-[#1F2937]/85">0XXX.XXX.XXX</dd>
-            <p className="mt-3 text-sm leading-6 text-[#1F2937]/70">
-              Fictieve placeholder en geen geldig KBO-nummer. MindBloom is geen aparte geregistreerde onderneming.
-            </p>
+            <dt className="font-semibold text-[#2F6F57]">
+              KBO-nummer
+            </dt>
+
+            <dd className="mt-2 leading-7 text-[#1F2937]/85">
+              0XXX.XXX.XXX
+
+              <p className="mt-3 text-sm leading-6 text-[#1F2937]/70">
+                Fictieve placeholder en geen geldig KBO-nummer.
+                MindBloom is geen aparte geregistreerde onderneming.
+              </p>
+            </dd>
           </div>
         </dl>
       </section>
@@ -371,15 +406,29 @@ function OverOnsContactPage() {
           ref={formRef}
         >
           <input name="form-name" type="hidden" value="contact" />
-          <div aria-hidden="true" className="hidden">
-            <label htmlFor="bot-field">Laat dit veld leeg</label>
-            <input id="bot-field" name="bot-field" onChange={(event) => updateField('botField', event.target.value)} tabIndex={-1} type="text" value={values.botField} />
+          {/* Verborgen honeypotveld voor spambescherming */}
+          <div className="hidden">
+            <label htmlFor="bot-field">
+              Laat dit veld leeg
+            </label>
+
+            <input
+              id="bot-field"
+              name="bot-field"
+              type="text"
+              tabIndex={-1}
+              autoComplete="off"
+              value={values.botField}
+              onChange={(event) =>
+                updateField('botField', event.target.value)
+              }
+            />
           </div>
 
           {status === 'error' && (
             <p className="rounded-lg border-l-4 border-[#B45309] bg-[#FFF8ED] px-4 py-4 leading-7 text-[#1F2937]" role="alert">
               {Object.keys(errors).length > 0
-                ? 'Controleer de gemarkeerde velden.'
+                ? 'Controleer je invoer. Vul de verplichte velden correct in. Bij elk foutief veld staat een uitleg.'
                 : 'Het verzenden is technisch niet gelukt. Je ingevulde gegevens zijn behouden; probeer het later opnieuw.'}
             </p>
           )}
