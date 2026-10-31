@@ -32,7 +32,11 @@ export function SiteFooter() {
           </nav>
         </div>
         <div className="mt-6 border-t border-[#7FB089]/40 pt-4 text-xs text-[#1F2937]/75">
-          © 2026 MindBloom. Educatief schoolproject.
+          <p>© 2026 MindBloom. Educatief schoolproject.</p>
+          <p className="mt-2 max-w-3xl leading-5">
+            Deze website is gemaakt in het kader van een onderwijsproject. De inhoud vertegenwoordigt de mening van de
+            makers en niet noodzakelijk die van de onderwijsinstelling.
+          </p>
         </div>
       </div>
     </footer>

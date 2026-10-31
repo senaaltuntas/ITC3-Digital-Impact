@@ -152,24 +152,24 @@ Voor elke fase:
 
 **Branch:** `feature/about-contact-transparency`
 
-- [ ] Bouw de pagina Over Ons & Contact met team- of organisatietekst, rollen en alleen gepubliceerde gegevens waarvoor toestemming bestaat.
-- [ ] Voeg teamfoto's en korte biografieën toe wanneer die inhoudelijk relevant zijn; gebruik alleen eigen, rechtenvrije of correct gelicentieerde foto's en regel vooraf schriftelijke toestemming en privacy voor herkenbare personen.
-- [ ] Behandel de verplichte contactgegevens uit de opdracht: een fysiek adres, een e-mailadres en een KBO-nummer.
-- [ ] Gebruik voor MindBloom als educatief project uitsluitend duidelijk gelabelde voorbeeld- of fictieve organisatiegegevens wanneer echte gegevens niet van toepassing zijn; presenteer fictieve namen, adressen, e-mailadressen, KBO-nummers of andere organisatiegegevens nooit als echt.
-- [ ] Voeg transparantie toe over organisatie, financiering, inkomsten/uitgaven of een jaarverslag; label ontbrekende gegevens als nog te publiceren.
-- [ ] Bouw een contactformulier met gekoppelde labels, verplichte velden, client-side validatie en begrijpelijke foutmeldingen.
-- [ ] Voeg een honeypotveld toe dat voor normale gebruikers verborgen maar niet verwarrend is, en blokkeer inzendingen wanneer het veld is ingevuld.
+- [x] Bouw de pagina Over Ons & Contact met team- of organisatietekst, rollen en alleen gepubliceerde gegevens waarvoor toestemming bestaat.
+- [x] Voeg teamfoto's en korte biografieën toe wanneer die inhoudelijk relevant zijn; gebruik alleen eigen, rechtenvrije of correct gelicentieerde foto's en regel vooraf schriftelijke toestemming en privacy voor herkenbare personen.
+- [x] Behandel de verplichte contactgegevens uit de opdracht: een fysiek adres, een e-mailadres en een KBO-nummer.
+- [x] Gebruik voor MindBloom als educatief project uitsluitend duidelijk gelabelde voorbeeld- of fictieve organisatiegegevens wanneer echte gegevens niet van toepassing zijn; presenteer fictieve namen, adressen, e-mailadressen, KBO-nummers of andere organisatiegegevens nooit als echt.
+- [x] Voeg transparantie toe over organisatie, financiering, inkomsten/uitgaven of een jaarverslag; label ontbrekende gegevens als nog te publiceren.
+- [x] Bouw een contactformulier met gekoppelde labels, verplichte velden, client-side validatie en begrijpelijke foutmeldingen.
+- [x] Voeg een honeypotveld toe dat voor normale gebruikers verborgen maar niet verwarrend is, en blokkeer inzendingen wanneer het veld is ingevuld.
 - [ ] Verwerk geldige berichten daadwerkelijk en veilig via een passende verwerkingsroute, met bescherming van persoonsgegevens, duidelijke foutafhandeling en controleerbare spamcontrole.
 - [ ] Zorg dat alle formuliervelden echte, gekoppelde labels en passende instructies hebben en dat Tab/Shift+Tab een logische volgorde volgt.
 - [ ] Toon duidelijke validatiefouten naast het juiste veld, koppel ze programmatisch aan dat veld en maak ze voor screenreaders beschikbaar.
 - [ ] Toon succes-, fout- en spamstatusmeldingen als toegankelijke statusmeldingen die screenreaders correct kunnen voorlezen, zonder ingevulde data onnodig te verliezen.
 - [ ] Controleer dat het volledige contactformulier zonder muis werkt en dat Enter/Space de juiste acties uitvoeren.
-- [ ] Toon een duidelijke successtatus en een expliciete foutstatus; verlies bij fouten geen ingevulde gebruikersdata.
+- [x] Toon een duidelijke successtatus en een expliciete foutstatus; verlies bij fouten geen ingevulde gebruikersdata.
 - [ ] Bouw de duidelijk bereikbare route `/privacy` (Privacyverklaring) met doel, grondslag, bewaartermijn, rechten, gegevensverwerking en contactpunt volgens de AVG/GDPR.
-- [ ] Bouw de duidelijk bereikbare route `/cookies` (Cookieverklaring) met gebruikte cookies, doelen, bewaartermijnen, eventuele toestemming en beheeropties volgens de AVG/GDPR.
-- [ ] Link beide juridische routes vanuit de footer, het contactformulier en andere relevante plekken.
-- [ ] Voeg de onderwijsproject-disclaimer uit `opgave/next-steps.md` toe aan de footer of juridische informatie.
-- [ ] Voeg crisis- en hulpinformatie toe zonder te suggereren dat MindBloom een spoeddienst is.
+- [x] Bouw de duidelijk bereikbare route `/cookies` (Cookieverklaring) met gebruikte cookies, doelen, bewaartermijnen, eventuele toestemming en beheeropties volgens de AVG/GDPR.
+- [x] Link beide juridische routes vanuit de footer, het contactformulier en andere relevante plekken.
+- [x] Voeg de onderwijsproject-disclaimer uit `opgave/next-steps.md` toe aan de footer of juridische informatie.
+- [x] Voeg crisis- en hulpinformatie toe zonder te suggereren dat MindBloom een spoeddienst is.
 
 **Controle vóór de PR:** geldige en ongeldige formulieren, honeypotgedrag, foutmeldingen via screenreader, privacytekst, contactlinks en volledige toetsenbordflow.
 
