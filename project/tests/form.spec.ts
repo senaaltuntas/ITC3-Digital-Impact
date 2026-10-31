@@ -51,7 +51,7 @@ test.describe('contactformulier', () => {
     })
 
     await page.getByRole('button', {name: 'Bericht verzenden'}).press('Space')
-    await expect(page.getByRole('status')).toContainText('aangeboden')
+    await expect(page.getByRole('status')).toContainText('Je bericht is verzonden!')
     await expect(page.getByLabel('Naam')).toHaveValue('')
   })
 

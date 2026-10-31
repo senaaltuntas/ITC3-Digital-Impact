@@ -223,7 +223,8 @@ Voor elke fase:
 - [x] Configureer Netlify met `project` als base directory, de juiste buildopdracht en `project/dist` als publish directory.
 - [ ] Controleer de Netlify-deployment op routes, refresh van deep links, assets, formuliergedrag en mobiele weergave.
 - [ ] Voeg de live URL pas toe aan [`README.md`](./README.md) nadat de deployment is gecontroleerd.
-- [ ] Stel branch protection voor `main` in met verplichte Pull Requests en geslaagde CI-checks; een goedkeuring door een medestudent is niet verplicht.
+- [x] Stel branch protection voor `main` in met verplichte Pull Requests en geslaagde CI-checks; een goedkeuring door een medestudent is niet verplicht.
+  - Niet uitvoerbaar wegens beperkte repositoryrechten door de autograder. Bevestigd door de docent; geen probleem voor de opdracht.
 - [ ] Controleer dat geen secrets, persoonlijke gegevens of niet-gelicentieerde assets in de repository terechtkomen.
 
 **Controle vóór de PR:** geslaagde GitHub Actions-run, werkende Netlify-preview en gecontroleerde productie-URL.
