@@ -72,6 +72,44 @@ de POST-response lokaal en testen dus geen echte Netlify-formulierontvangst.
 
 De handmatige Fase 1-controle omvat de zeven routes, mobiele navigatie, Tab, Shift+Tab, Enter, Escape, de skip-link en een viewport van 320px.
 
+## CI/CD en deployment
+
+De GitHub Actions-workflow in
+[`.github/workflows/playwright.yml`](./.github/workflows/playwright.yml) draait bij
+pushes naar `main` en Pull Requests naar `main`. De workflow gebruikt Node.js 22,
+pnpm 10.16.1, installeert vanuit `project/` met
+`pnpm install --frozen-lockfile`, installeert Chromium met Linux-dependencies en
+voert lint, build en beide bestaande Playwright-projecten uit. Bij een fout worden
+het HTML-rapport en de relevante testresultaten als artifacts bewaard.
+
+De Netlify-instellingen staan in [`netlify.toml`](./netlify.toml). De base directory
+is `project`, het buildcommando is `pnpm build` en de publish directory is
+`dist` binnen die base directory (`project/dist` vanaf de repositoryroot). De
+SPA-fallback stuurt onbekende routes naar `index.html`; bestaande statische
+bestanden, downloads en afbeeldingen blijven rechtstreeks beschikbaar.
+
+Voor branch protection moet je in GitHub handmatig voor `main` Pull Requests en
+de geslaagde Actions-check verplicht maken. Controleer ook dat directe pushes
+worden beperkt volgens de teamafspraken. De workflow maakt geen secrets aan en
+heeft alleen leesrechten voor de repository.
+
+## Netlify Forms en privacy vóór live gebruik
+
+De statische Netlify Forms-definitie staat in
+[`project/public/__forms.html`](./project/public/__forms.html). De definitie
+gebruikt dezelfde formuliernaam en veldnamen als het React-formulier:
+`contact`, `form-name`, `name`, `email`, `subject`, `message` en `bot-field`.
+De lokale Playwright-tests mocken POST-responses en bewijzen geen echte Netlify-
+ontvangst.
+
+Vóór verwerking van echte persoonsgegevens moeten de verantwoordelijke
+organisatie, privacycontactpersoon, rechtsgrond, bewaartermijn, toegangs- en
+beveiligingsafspraken, verwerkersafspraken met Netlify en eventuele doorgifte
+buiten de EER nog worden vastgesteld. Deze gegevens zijn niet ingevuld of
+verzonnen; voer vóór publieke ingebruikname een succesvolle live formuliercheck
+en een privacy/juridische controle uit. Zie ook de bestaande
+[privacyverklaring](./project/src/pages/privacy/privacyPage.tsx).
+
 ## AI-gebruik en ontwikkelkeuzes
 
 AI-ondersteuning is gebruikt voor analyse van de projectstructuur, codevoorstellen en controle van toetsenbordtoegankelijkheid. De gegenereerde voorstellen zijn handmatig beoordeeld, aangepast en lokaal gecontroleerd met browsercontroles, build en linting.
