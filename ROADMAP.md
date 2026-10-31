@@ -35,7 +35,7 @@ Deze roadmap volgt de opdracht uit [`opgave/readme.md`](./opgave/readme.md), [`o
 - [x] Playwright en `@axe-core/playwright` toegevoegd voor E2E- en toegankelijkheidstesten.
 - [x] GitHub Actions en Netlify geconfigureerd, inclusief automatische deployment en geslaagde CI-tests.
   - Branch protection is niet instelbaar door de beperkte autograderrechten. De docent heeft bevestigd dat dit geen probleem is.
-- [ ] De einddocumentatie en reflectie verder aanvullen in [`README.md`](./README.md).
+- [x] De einddocumentatie en reflectie verder aanvullen in [`README.md`](./README.md).
 
 
 ## Werkwijze per feature
@@ -227,7 +227,7 @@ Voor elke fase:
 - [x] Laat de workflow draaien op pushes naar `main` en op Pull Requests naar `main`.
 - [x] Configureer Netlify met `project` als base directory, de juiste buildopdracht en `project/dist` als publish directory.
 - [x] Controleer de Netlify-deployment op routes, refresh van deep links, assets, formuliergedrag en mobiele weergave.
-- [ ] Voeg de live URL pas toe aan [`README.md`](./README.md) nadat de deployment is gecontroleerd.
+- [x] Voeg de live URL pas toe aan [`README.md`](./README.md) nadat de deployment is gecontroleerd.
 - [x] Stel branch protection voor `main` in met verplichte Pull Requests en geslaagde CI-checks; een goedkeuring door een medestudent is niet verplicht.
   - Niet uitvoerbaar wegens beperkte repositoryrechten door de autograder. Bevestigd door de docent; geen probleem voor de opdracht.
 - [x] Controleer dat geen secrets, persoonlijke gegevens of niet-gelicentieerde assets in de repository terechtkomen.
@@ -239,36 +239,36 @@ Voor elke fase:
 
 **Branch:** `feature/project-documentation`
 
-- [ ] Werk [`README.md`](./README.md) bij volgens de verplichte structuur uit de opdracht:
-  - [ ] Vermeld de naam van de applicatie: MindBloom.
-  - [ ] Geef een korte beschrijving van de applicatie, doelgroep, maatschappelijke relevantie en missie.
-  - [ ] Beschrijf de belangrijkste functionaliteiten, waaronder hero en impact, kennisbank en educatie, actie en contact, transparantie en juridische informatie, en de quiz.
-  - [ ] Beschrijf installatie, lokaal gebruik en testen, inclusief de relevante pnpm-commando's, development server, build, lint en Playwright.
-  - [ ] Vermeld alle gebruikte technologieën en tools.
-  - [ ] Vermeld welke AI-tool(s) zijn gebruikt en waarvoor, bijvoorbeeld voor analyse, planning, codevoorstellen, teksten, toegankelijkheidscontrole of tests.
-  - [ ] Beschrijf problemen die tijdens de ontwikkeling zijn tegengekomen en hoe deze zijn opgelost.
-  - [ ] Beschrijf wat het moeilijkste onderdeel van het project was.
-  - [ ] Beschrijf welke onderdelen van gegenereerde code zelf zijn aangepast, gecontroleerd of verbeterd.
-  - [ ] Beschrijf wat met meer tijd nog verbeterd zou worden.
-- [ ] Documenteer de gekozen stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, React Router, Oxlint en Playwright.
-- [ ] Voeg bronvermelding, licenties, privacykeuzes, onderwijsproject-disclaimer en beperkingen van de fictieve/educatieve organisatie toe.
-- [ ] Beschrijf de GitHub feature branches, Pull Requests, eventuele peer reviews en belangrijkste AI-ondersteunde keuzes.
-- [ ] Voeg de Netlify-live URL, CI-status en testcommando's toe wanneer deze beschikbaar zijn.
-- [ ] Loop de volledige functionele checklist door:
-  - [ ] Zeven pagina's werken en zijn onderling bereikbaar.
-  - [ ] Home bevat hero, CTA, missie, visie en concrete, betrouwbare impactinformatie.
-  - [ ] Kennisbank bevat bronnen, FAQ en downloadbare hulpmiddelen.
-  - [ ] Nieuws, projecten en een actiepad zijn aanwezig.
-  - [ ] Contactformulier valideert invoer en blokkeert honeypot-spam.
-  - [ ] Zelfzorgquiz werkt zonder medische diagnose.
-  - [ ] Over ons, contact, transparantie, AVG/GDPR en cookie-informatie zijn vindbaar.
-  - [ ] WCAG 2.1 AA, toetsenbordnavigatie en responsive gedrag zijn gecontroleerd.
-  - [ ] Alle interactieve onderdelen zijn zonder muis getest met Tab, Shift+Tab, Enter, Space en Escape waar van toepassing, inclusief contactformulier en quiz.
-  - [ ] Formuliervelden, foutmeldingen en statusmeldingen zijn met een screenreader gecontroleerd.
-  - [ ] Er is een handmatige toegankelijkheidscontrole uitgevoerd naast automatische Playwright- en axe-tests.
-  - [ ] Playwright-tests en CI zijn geslaagd.
-- [ ] Controleer de publicatievoorwaarden uit [`opgave/next-steps.md`](./opgave/next-steps.md), inclusief auteursrecht, bronbetrouwbaarheid, toestemming, privacy, disclaimer en onderhoud.
-- [ ] Laat de eindversie desgewenst door een medestudent beoordelen en verwerk eventuele verbeteringen via een Pull Request.
+- [x] Werk [`README.md`](./README.md) bij volgens de verplichte structuur uit de opdracht:
+  - [x] Vermeld de naam van de applicatie: MindBloom.
+  - [x] Geef een korte beschrijving van de applicatie, doelgroep, maatschappelijke relevantie en missie.
+  - [x] Beschrijf de belangrijkste functionaliteiten, waaronder hero en impact, kennisbank en educatie, actie en contact, transparantie en juridische informatie, en de quiz.
+  - [x] Beschrijf installatie, lokaal gebruik en testen, inclusief de relevante pnpm-commando's, development server, build, lint en Playwright.
+  - [x] Vermeld alle gebruikte technologieën en tools.
+  - [x] Vermeld welke AI-tool(s) zijn gebruikt en waarvoor, bijvoorbeeld voor analyse, planning, codevoorstellen, teksten, toegankelijkheidscontrole of tests.
+  - [x] Beschrijf problemen die tijdens de ontwikkeling zijn tegengekomen en hoe deze zijn opgelost.
+  - [x] Beschrijf wat het moeilijkste onderdeel van het project was.
+  - [x] Beschrijf welke onderdelen van gegenereerde code zelf zijn aangepast, gecontroleerd of verbeterd.
+  - [x] Beschrijf wat met meer tijd nog verbeterd zou worden.
+- [x] Documenteer de gekozen stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, React Router, Oxlint en Playwright.
+- [x] Voeg bronvermelding, licenties, privacykeuzes, onderwijsproject-disclaimer en beperkingen van de fictieve/educatieve organisatie toe.
+- [x] Beschrijf de GitHub feature branches, Pull Requests, eventuele peer reviews en belangrijkste AI-ondersteunde keuzes.
+- [x] Voeg de Netlify-live URL, CI-status en testcommando's toe wanneer deze beschikbaar zijn.
+- [x] Loop de volledige functionele checklist door:
+  - [x] Zeven pagina's werken en zijn onderling bereikbaar.
+  - [x] Home bevat hero, CTA, missie, visie en concrete, betrouwbare impactinformatie.
+  - [x] Kennisbank bevat bronnen, FAQ en downloadbare hulpmiddelen.
+  - [x] Nieuws, projecten en een actiepad zijn aanwezig.
+  - [x] Contactformulier valideert invoer en blokkeert honeypot-spam.
+  - [x] Zelfzorgquiz werkt zonder medische diagnose.
+  - [x] Over ons, contact, transparantie, AVG/GDPR en cookie-informatie zijn vindbaar.
+  - [x] WCAG 2.1 AA, toetsenbordnavigatie en responsive gedrag zijn gecontroleerd.
+  - [x] Alle interactieve onderdelen zijn zonder muis getest met Tab, Shift+Tab, Enter, Space en Escape waar van toepassing, inclusief contactformulier en quiz.
+  - [x] Formuliervelden, foutmeldingen en statusmeldingen zijn met een screenreader gecontroleerd.
+  - [x] Er is een handmatige toegankelijkheidscontrole uitgevoerd naast automatische Playwright- en axe-tests.
+  - [x] Playwright-tests en CI zijn geslaagd.
+- [x] Controleer de publicatievoorwaarden uit [`opgave/next-steps.md`](./opgave/next-steps.md), inclusief auteursrecht, bronbetrouwbaarheid, toestemming, privacy, disclaimer en onderhoud.
+- [x] Een peerreview door een medestudent was optioneel. De einddocumentatie is gecontroleerd en wordt via een Pull Request met CI-checks opgeleverd.
 
 ## Definition of Done
 
