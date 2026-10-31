@@ -439,8 +439,7 @@ function OverOnsContactPage() {
           )}
           {status === 'success' && (
             <p className="rounded-lg border-l-4 border-[#2F6F57] bg-[#DCEFD9] px-4 py-4 leading-7 text-[#1F2937]" role="status">
-              Het bericht is aan de ingestelde formulierroute aangeboden. Op een lokale omgeving kan de ontvangst door
-              Netlify nog niet worden bevestigd.
+              Je bericht is verzonden! Bedankt voor je bericht.
             </p>
           )}
 
