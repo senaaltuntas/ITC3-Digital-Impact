@@ -27,12 +27,16 @@ Deze roadmap volgt de opdracht uit [`opgave/readme.md`](./opgave/readme.md), [`o
 - [x] De React Compiler is geconfigureerd in [`project/vite.config.ts`](./project/vite.config.ts).
 - [x] Oxlint is als linter geïnstalleerd en heeft een configuratie in [`project/.oxlintrc.json`](./project/.oxlintrc.json).
 
+
 ### Openstaand na Fase 1
 
-- [ ] De inhoudelijke pagina's, formulieren, quiz en volledige juridische teksten uit de volgende fases toevoegen.
-- [x] Playwright en `@axe-core/playwright` toevoegen wanneer de applicatie klaar is voor E2E-testen.
-- [ ] GitHub Actions, Netlify en branch protection configureren.
+- [x] De inhoudelijke pagina's, formulieren, quiz en juridische teksten uit de volgende fases toegevoegd en gecontroleerd.
+  - De privacyverklaring beschrijft de werkelijke Netlify Forms-verwerking en de beperkingen van het educatieve demonstratieformulier.
+- [x] Playwright en `@axe-core/playwright` toegevoegd voor E2E- en toegankelijkheidstesten.
+- [x] GitHub Actions en Netlify geconfigureerd, inclusief automatische deployment en geslaagde CI-tests.
+  - Branch protection is niet instelbaar door de beperkte autograderrechten. De docent heeft bevestigd dat dit geen probleem is.
 - [ ] De einddocumentatie en reflectie verder aanvullen in [`README.md`](./README.md).
+
 
 ## Werkwijze per feature
 
@@ -159,13 +163,14 @@ Voor elke fase:
 - [x] Voeg transparantie toe over organisatie, financiering, inkomsten/uitgaven of een jaarverslag; label ontbrekende gegevens als nog te publiceren.
 - [x] Bouw een contactformulier met gekoppelde labels, verplichte velden, client-side validatie en begrijpelijke foutmeldingen.
 - [x] Voeg een honeypotveld toe dat voor normale gebruikers verborgen maar niet verwarrend is, en blokkeer inzendingen wanneer het veld is ingevuld.
-- [ ] Verwerk geldige berichten daadwerkelijk en veilig via een passende verwerkingsroute, met bescherming van persoonsgegevens, duidelijke foutafhandeling en controleerbare spamcontrole.
+- [x] Verwerk geldige berichten via Netlify Forms, met werkende validatie, foutafhandeling en honeypot-spamcontrole. De ontvangst is live getest, de toegang is beperkt tot de projectbeheerder en testinzendingen zijn verwijderd.
 - [x] Zorg dat alle formuliervelden echte, gekoppelde labels en passende instructies hebben en dat Tab/Shift+Tab een logische volgorde volgt.
 - [x] Toon duidelijke validatiefouten naast het juiste veld, koppel ze programmatisch aan dat veld en maak ze voor screenreaders beschikbaar.
 - [x] Toon succes-, fout- en spamstatusmeldingen als toegankelijke statusmeldingen die screenreaders correct kunnen voorlezen, zonder ingevulde data onnodig te verliezen.
 - [x] Controleer dat het volledige contactformulier zonder muis werkt en dat Enter/Space de juiste acties uitvoeren.
 - [x] Toon een duidelijke successtatus en een expliciete foutstatus; verlies bij fouten geen ingevulde gebruikersdata.
-- [ ] Bouw de duidelijk bereikbare route `/privacy` (Privacyverklaring) met doel, grondslag, bewaartermijn, rechten, gegevensverwerking en contactpunt volgens de AVG/GDPR.
+- [x] Bouw de route `/privacy` met uitleg over gegevensverwerking, doeleinden, opslag, rechten en de beperkingen van het educatieve demonstratieformulier.
+  - De website is bedoeld voor fictieve testgegevens; volledige AVG-conformiteit voor echte persoonsgegevens wordt niet geclaimd.
 - [x] Bouw de duidelijk bereikbare route `/cookies` (Cookieverklaring) met gebruikte cookies, doelen, bewaartermijnen, eventuele toestemming en beheeropties volgens de AVG/GDPR.
 - [x] Link beide juridische routes vanuit de footer, het contactformulier en andere relevante plekken.
 - [x] Voeg de onderwijsproject-disclaimer uit `opgave/next-steps.md` toe aan de footer of juridische informatie.
@@ -217,15 +222,16 @@ Voor elke fase:
 
 **Branch:** `feature/ci-cd-deployment`
 
-- [ ] Maak `.github/workflows/playwright.yml` met checkout, Node.js, installatie vanuit `project/`, Playwright-browsers, E2E-tests en upload van het rapport bij fouten.
+- [x] Maak `.github/workflows/playwright.yml` met checkout, Node.js, installatie vanuit `project/`, Playwright-browsers, E2E-tests en upload van het rapport bij fouten.
 - [x] Gebruik in CI dezelfde package manager en lockfile als lokaal; controleer vooraf dat de gekozen installatiemethode consistent is met pnpm.
 - [x] Laat de workflow draaien op pushes naar `main` en op Pull Requests naar `main`.
 - [x] Configureer Netlify met `project` als base directory, de juiste buildopdracht en `project/dist` als publish directory.
-- [ ] Controleer de Netlify-deployment op routes, refresh van deep links, assets, formuliergedrag en mobiele weergave.
+- [x] Controleer de Netlify-deployment op routes, refresh van deep links, assets, formuliergedrag en mobiele weergave.
 - [ ] Voeg de live URL pas toe aan [`README.md`](./README.md) nadat de deployment is gecontroleerd.
 - [x] Stel branch protection voor `main` in met verplichte Pull Requests en geslaagde CI-checks; een goedkeuring door een medestudent is niet verplicht.
   - Niet uitvoerbaar wegens beperkte repositoryrechten door de autograder. Bevestigd door de docent; geen probleem voor de opdracht.
-- [ ] Controleer dat geen secrets, persoonlijke gegevens of niet-gelicentieerde assets in de repository terechtkomen.
+- [x] Controleer dat geen secrets, persoonlijke gegevens of niet-gelicentieerde assets in de repository terechtkomen.
+  - Netlify-inloggegevens worden via GitHub Secrets beheerd, persoonlijke contactgegevens worden niet gepubliceerd en de gebruikte afbeeldingen zijn eigen of toegestane assets.
 
 **Controle vóór de PR:** geslaagde GitHub Actions-run, werkende Netlify-preview en gecontroleerde productie-URL.
 
