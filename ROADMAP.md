@@ -218,9 +218,9 @@ Voor elke fase:
 **Branch:** `feature/ci-cd-deployment`
 
 - [ ] Maak `.github/workflows/playwright.yml` met checkout, Node.js, installatie vanuit `project/`, Playwright-browsers, E2E-tests en upload van het rapport bij fouten.
-- [ ] Gebruik in CI dezelfde package manager en lockfile als lokaal; controleer vooraf dat de gekozen installatiemethode consistent is met pnpm.
-- [ ] Laat de workflow draaien op pushes naar `main` en op Pull Requests naar `main`.
-- [ ] Configureer Netlify met `project` als base directory, de juiste buildopdracht en `project/dist` als publish directory.
+- [x] Gebruik in CI dezelfde package manager en lockfile als lokaal; controleer vooraf dat de gekozen installatiemethode consistent is met pnpm.
+- [x] Laat de workflow draaien op pushes naar `main` en op Pull Requests naar `main`.
+- [x] Configureer Netlify met `project` als base directory, de juiste buildopdracht en `project/dist` als publish directory.
 - [ ] Controleer de Netlify-deployment op routes, refresh van deep links, assets, formuliergedrag en mobiele weergave.
 - [ ] Voeg de live URL pas toe aan [`README.md`](./README.md) nadat de deployment is gecontroleerd.
 - [ ] Stel branch protection voor `main` in met verplichte Pull Requests en geslaagde CI-checks; een goedkeuring door een medestudent is niet verplicht.
